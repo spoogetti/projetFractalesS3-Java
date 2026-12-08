@@ -2,6 +2,8 @@
 
 A desktop fractal explorer written in Java with Swing, made with Romain Champlon in the second year of my computer science degree (IUT de Bordeaux).
 
+**Blog article:** [A java program to explore fractals](https://spoogetti.github.io/spageti-hugo-blog/posts/2021/4-april/a-java-program-to-explore-fractals/): the context of the project and how it was built.
+
 ![Mandelbrot set](docs/mandelbrot.png)
 
 ## Features
